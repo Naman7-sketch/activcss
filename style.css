@@ -1,0 +1,19 @@
+body{background-color: aqua;
+font-family:cursive;
+text-align: center;}
+
+h1{color: blue;
+font-size: 50px;}
+
+a{color:chocolate;
+text-decoration:none;}
+
+a:hover{color: blueviolet;
+text-decoration: underline;}
+
+h1+p{font-size: bold;
+color: black;}
+
+ul li:nth-child(3){color: brown;}
+
+ul li::before{content: "🚀";}
